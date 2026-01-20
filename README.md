@@ -1,2 +1,2 @@
 # Sheriyans-Coding-School_Java_Script_Project
-I created a Theme Preference Toggle Button that allows users to switch between Light and Dark mode using HTML, CSS, and JavaScript
+I created a Theme Preference Toggle Button that allows users to switch between Light and Dark mode using HTML, CSS, and JavaScript. The selected theme is stored in localStorage, so when the page reloads, the user’s preference is saved and automatically applied. This project helped me understand DOM manipulation, event handling, and localStorage usage, as taught by Sheriyans Coding School.
